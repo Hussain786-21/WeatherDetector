@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/WeatherDetector/static/css/main.98e8d5d2.chunk.css",
+    "main.js": "/WeatherDetector/static/js/main.dde2bd69.chunk.js",
+    "main.js.map": "/WeatherDetector/static/js/main.dde2bd69.chunk.js.map",
+    "runtime-main.js": "/WeatherDetector/static/js/runtime-main.242956a0.js",
+    "runtime-main.js.map": "/WeatherDetector/static/js/runtime-main.242956a0.js.map",
+    "static/js/2.3569ebc9.chunk.js": "/WeatherDetector/static/js/2.3569ebc9.chunk.js",
+    "static/js/2.3569ebc9.chunk.js.map": "/WeatherDetector/static/js/2.3569ebc9.chunk.js.map",
+    "static/js/3.d50d05f4.chunk.js": "/WeatherDetector/static/js/3.d50d05f4.chunk.js",
+    "static/js/3.d50d05f4.chunk.js.map": "/WeatherDetector/static/js/3.d50d05f4.chunk.js.map",
+    "index.html": "/WeatherDetector/index.html",
+    "static/css/main.98e8d5d2.chunk.css.map": "/WeatherDetector/static/css/main.98e8d5d2.chunk.css.map",
+    "static/js/2.3569ebc9.chunk.js.LICENSE.txt": "/WeatherDetector/static/js/2.3569ebc9.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.242956a0.js",
+    "static/js/2.3569ebc9.chunk.js",
+    "static/css/main.98e8d5d2.chunk.css",
+    "static/js/main.dde2bd69.chunk.js"
+  ]
+}
